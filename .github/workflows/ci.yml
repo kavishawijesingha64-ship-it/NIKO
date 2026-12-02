@@ -1,0 +1,36 @@
+name: Niko checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Compile Python
+        run: python -m py_compile app.py voice_engine.py scripts/smoke_test.py
+      - name: Check shell scripts
+        run: |
+          for file in run.sh scripts/*.sh; do
+            bash -n "$file"
+          done
+      - name: Check browser JavaScript
+        run: node --check web/app.js
+      - name: Run smoke tests
+        run: python scripts/smoke_test.py
