@@ -1,0 +1,8 @@
+Niko Studio is an unofficial, independent implementation inspired by the public Project Riko repository's documented voice-to-chat-to-speech-to-VRM architecture.
+
+Project Riko: https://github.com/rayenfeng/riko_project
+The public Project Riko repository identifies its license as MIT. This package does not contain copied upstream source files and is not an official Project Riko release.
+
+Runtime dependencies are separate projects with their own licenses. This package uses Three.js, @pixiv/three-vrm, and @pixiv/three-vrm-animation from CDN URLs. Users should consult the respective projects' licenses and notices.
+
+Avatar files, voice models, and animation clips are not included. Users are responsible for complying with their own asset licenses.
