@@ -1,5 +1,17 @@
 # Changelog
 
+## v3.0.0 — Voice bundle packaging update
+
+This entry records the v3.0.0 voice-bundled workspace package. The full runnable application source has not yet been synced into this GitHub repository.
+
+- Bundled Whisper.cpp 1.9.6 source and the `ggml-tiny.bin` model for local speech recognition.
+- Bundled the Piper Linux x86_64 runtime, Lessac medium ONNX voice, and its JSON configuration.
+- Added/updated `setup.sh` and `run.sh` for voice asset preparation and application startup.
+- Added voice-bundle setup documentation and an asset manifest with SHA-256 checksums.
+- Verification recorded: ZIP integrity, Python compilation, 38 automated tests, Piper extraction/inference smoke test, and Whisper source extraction passed.
+- Outstanding: Whisper compilation, physical microphone/speaker checks, and full end-to-end voice testing were not completed.
+- Kokoro is not included in this voice bundle.
+
 ## v1.6.0 — Desktop control, screen vision, and VRM self-awareness
 
 - Added installed-application discovery using visible XDG desktop entries and safe application launching.
