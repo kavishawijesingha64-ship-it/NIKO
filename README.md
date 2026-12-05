@@ -33,3 +33,7 @@ Speech recognition and TTS run locally after model downloads. VRM rendering, cam
 ## Credits and licensing
 
 Niko is an independent project inspired by the documented architecture of Project Riko, not an official fork or release. See NOTICE.txt and LICENSE. Runtime dependencies and models retain their own licenses.
+
+
+this is an only linux project if there is ani deve ho whants to port this to windows go a head i don't care
+and shoot me an e-mail kavishawijesingha64@gmail.com
