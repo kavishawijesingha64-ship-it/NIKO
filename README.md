@@ -25,6 +25,8 @@ Speech recognition and TTS run locally after model downloads. VRM rendering, cam
 
 ## Safety and privacy
 
+- this is an only linux project if there is ani deve ho whants to port this to windows go a head i don't care
+  and shoot me an e-mail kavishawijesingha64@gmail.com
 - Never commit .env, API keys, recordings, screen captures, model weights, or private avatar files.
 - Camera and screen frames remain local unless the user explicitly requests remote Groq analysis.
 - Desktop typing and window closing require confirmation.
@@ -35,5 +37,3 @@ Speech recognition and TTS run locally after model downloads. VRM rendering, cam
 Niko is an independent project inspired by the documented architecture of Project Riko, not an official fork or release. See NOTICE.txt and LICENSE. Runtime dependencies and models retain their own licenses.
 
 
-this is an only linux project if there is ani deve ho whants to port this to windows go a head i don't care
-and shoot me an e-mail kavishawijesingha64@gmail.com
